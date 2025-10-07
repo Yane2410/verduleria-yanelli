@@ -1,0 +1,14 @@
+.bg-gradient-green-orange{
+  background: linear-gradient(90deg,#22c55e,#f59e0b);
+}
+.hero{
+  background: linear-gradient(135deg,#fef9c3,#dcfce7);
+  border: 1px solid #e2e8f0;
+}
+.table thead th { background:#f8fafc; }
+
+.active-link{
+  outline: 2px solid rgba(255,255,255,.7);
+  box-shadow: 0 0 0 2px rgba(0,0,0,.05) inset;
+  font-weight: 600;
+}

@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block nav_cli %}active-link{% endblock %}
+{% block content %}
+<h3>¿Borrar cliente "{{ object }}"?</h3>
+<form method="post">{% csrf_token %}
+  <button class="btn btn-danger">Sí, borrar</button>
+  <a class="btn btn-secondary" href="{% url 'clientes_lista' %}">Cancelar</a>
+</form>
+{% endblock %}

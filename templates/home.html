@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block title %}Inicio - Verdulería Yanelli{% endblock %}
+{% block content %}
+<section class="p-4 p-md-5 rounded-4 hero">
+  <h1 class="display-6 fw-bold mb-2">Bienvenid@ a la Verdulería Yanelli</h1>
+  <p class="lead">Gestión de <strong>Productos</strong>, <strong>Proveedores</strong> y <strong>Clientes</strong> con un clic.</p>
+  <div class="d-flex gap-2 mt-3">
+    <a class="btn btn-success" href="{% url 'productos_lista' %}">Ver productos</a>
+    <a class="btn btn-warning" href="{% url 'clientes_lista' %}">Ver clientes</a>
+  </div>
+</section>
+{% endblock %}

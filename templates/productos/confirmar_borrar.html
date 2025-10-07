@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block nav_prod %}active-link{% endblock %}
+{% block content %}
+<h3>¿Borrar producto "{{ object }}"?</h3>
+<form method="post">{% csrf_token %}
+  <button class="btn btn-danger">Sí, borrar</button>
+  <a class="btn btn-secondary" href="{% url 'productos_lista' %}">Cancelar</a>
+</form>
+{% endblock %}
